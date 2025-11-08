@@ -7,6 +7,10 @@ Perfect for monitoring Node.js applications, web servers, or any application tha
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Node Version](https://img.shields.io/badge/node->=14-green.svg)
 
+<a href="https://glama.ai/mcp/servers/@mariosss/local-logs-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@mariosss/local-logs-mcp-server/badge" alt="Local Logs Server MCP server" />
+</a>
+
 ## ✨ Features
 
 - 📁 **Log File Discovery** - Automatically finds and lists available log files
@@ -361,4 +365,3 @@ export LOG_EXTENSIONS=".log,.txt,.out"
 ---
 
 **Made with ❤️ for the MCP community**
-
